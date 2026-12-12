@@ -1,67 +1,55 @@
-<div align="center">
-   <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto;">
-      <img src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='70' style="margin: 5px;"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=100&size=20&duration=4000&pause=100&color=FF0000&center=true&vCenter=true&multiline=true&width=220&height=60&lines=Hello+hello;I'm+Nuncvc1v0" style="max-width: 70%;" /><img src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='70' style="margin: 5px;">
-   </div>
-</div>
+# Nuncvc1v0
 
-<hr/>
+**Full-Stack, Backend & DevOps Engineer** · Founder of [**@NVCLab**](https://github.com/NVCLab)  
+Based in Poland (EU) · Open to **Remote Roles** & **Freelance Projects**
 
-<div align="center">
-   <h3>👨‍💻 About Me</h3>
-   <div style="display: flex; flex-direction: column; align-items: center; max-width: 300px; margin: 0 auto;">
-      <p>🎼 <b>Back-end Developer | DevOps</b></p>
-      <p>🔥 <b>FastAPI, Python, Scalable Architectures</b></p>
-      <p>🚀 <b>High-load Systems & Cloud Solutions</b></p>
-      <p>🎮 <b>Music | Games | Code</b></p>
-   </div>
-</div>
+I design, build, and operate production web platforms, high-load Python backends, Telegram ecosystems (bots & Mini Apps), and declarative self-hosted infrastructure — end to end, from architecture to zero-downtime deployment.
 
-<hr/>
+---
 
-<div align="center">
-   <h3>🛠️ Tech Stack</h3>
-   
-   <details open>
-      <summary><h4 style="display: inline-block; margin: 0;">Languages & Frameworks</h4></summary>
-      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; justify-items: center; max-width: 300px; margin: 0 auto; padding: 10px;">
-         <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="35" height="35" /></a>
-         <a href="https://fastapi.tiangolo.com" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" alt="FastAPI" width="35" height="35" /></a>
-         <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="35" height="35" /></a>
-         <a href="https://www.matlab.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="35" height="35" /></a>
-      </div>
-   </details>
-   
-   <details open>
-      <summary><h4 style="display: inline-block; margin: 0;">DevOps & Databases</h4></summary>
-      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; justify-items: center; max-width: 300px; margin: 0 auto; padding: 10px;">
-         <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="35" height="35" /></a>
-         <a href="https://kubernetes.io" target="_blank"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="35" height="35" /></a>
-         <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="35" height="35" /></a>
-         <a href="https://redis.io" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="35" height="35" /></a>
-         <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="35" height="35" /></a>
-         <a href="https://www.nginx.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="35" height="35" /></a>
-         <a href="https://www.mysql.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="35" height="35" /></a>
-         <a href="https://www.sqlite.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="35" height="35" /></a>
-      </div>
-   </details>
-   
-   <details open>
-      <summary><h4 style="display: inline-block; margin: 0;">Other Tools</h4></summary>
-      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; justify-items: center; max-width: 300px; margin: 0 auto; padding: 10px;">
-         <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="35" height="35" /></a>
-         <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="35" height="35" /></a>
-         <a href="https://prometheus.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="35" height="35" /></a>
-         <a href="https://grafana.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" width="35" height="35" /></a>
-      </div>
-   </details>
-</div>
+## Featured Production Products
 
-<hr/>
+*Production source repositories are maintained privately under [@NVCLab](https://github.com/NVCLab); live apps and public issue tracking are linked below.*
 
-<div align="center">
-   <h3>🌊 GitHub Stats</h3>
-   
-   <img width="280px" src="https://github-readme-stats.vercel.app/api?username=nuncvc1v0&show_icons=true&theme=dark&icon_color=FF0000&title_color=FF0000&text_color=FFFFFF&hide_border=true&card_width=280" alt="GitHub Stats" />
-   
-   <img width="280px" src="https://github-readme-streak-stats.herokuapp.com/?user=nuncvc1v0&theme=dark&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&hide_border=true&card_width=280" alt="GitHub Streak" />
-</div>
+| Product | Live URL | What It Is & Engineering Highlights |
+| :--- | :--- | :--- |
+| **HubSupports** | [hs.nvclab.com](https://hs.nvclab.com/miniapp/) | Multi-tenant Telegram support platform combining client support bots (`aiogram 3`), an operator web dashboard, and a Telegram Mini App. Built on async Python, FastAPI, PostgreSQL 17, and Valkey. |
+| **GameHub** | [gamehub.nvclab.com](https://gamehub.nvclab.com) | Ad-free modular browser gaming platform featuring 14 instant games, real-time WebSocket PvP, cloud saves, and a 4-tier Canvas/SVG graphics engine. Built with React 19, TypeScript, Vite, and Tailwind CSS 4. |
+| **NvcLab Infrastructure** | [@NVCLab](https://github.com/NVCLab) | Declarative Ansible & Docker Compose production infrastructure with GitHub Actions → GHCR CI/CD, PostgreSQL 17 (`pgvector`), Valkey, Cloudflare Tunnels, Tailscale mesh networking, and encrypted R2 (`restic`) backups. |
+
+---
+
+## What I Build
+
+- **Backend & APIs:** Async REST & WebSocket services with Python, FastAPI, SQLAlchemy 2, PostgreSQL, and Valkey/Redis.
+- **Telegram Ecosystems:** Multi-tenant bots, Telegram Mini Apps (TMA), payment integrations, admin/operator dashboards, and AI-powered workflows.
+- **Frontend & Web Apps:** Fast, responsive TypeScript/React applications with Vite, Tailwind CSS, and `shadcn/ui`.
+- **DevOps & Automation:** Dockerized deployments, declarative Ansible provisioning, CI/CD pipelines (GitHub Actions → GHCR), Nginx, Cloudflare Tunnels, monitoring, and automated encrypted backups.
+
+---
+
+## Core Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend** | `Python` · `FastAPI` · `async SQLAlchemy 2` · `aiogram 3` · `WebSockets` · `REST APIs` |
+| **Frontend** | `TypeScript` · `React 19` · `Vite` · `Tailwind CSS 4` · `shadcn/ui` · `Canvas / SVG` |
+| **Data & Caching** | `PostgreSQL 17 (pgvector)` · `Valkey / Redis` · `SQLite` · `MongoDB` |
+| **DevOps & Cloud** | `Docker & Compose` · `Ansible` · `GitHub Actions` · `Nginx` · `Linux` · `Cloudflare Tunnels & R2` · `Tailscale` · `Prometheus & Grafana` |
+
+---
+
+## Public Repositories
+
+- [**NVCLab/docker-skills**](https://github.com/NVCLab/docker-skills) — Modular AI agent skills for Dockerfiles, multi-stage & Distroless builds, BuildKit caching/secrets, and GitHub Actions CI.
+- [**NVCLab/nvclab-issues**](https://github.com/NVCLab/nvclab-issues) — Public issue tracker, roadmap, and bug reports for NvcLab products.
+
+---
+
+## Contact & Availability
+
+Available for **remote engineering roles (Poland / EU)** and **freelance projects** (Telegram bots & Mini Apps, FastAPI backends, React/TypeScript web apps, VPS/Docker/Ansible setups).
+
+- **Email:** [help@nvclab.com](mailto:help@nvclab.com)
+- **Telegram:** [@NVCLabSupportBot](https://t.me/NVCLabSupportBot)
+- **Organization:** [github.com/NVCLab](https://github.com/NVCLab)
