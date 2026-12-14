@@ -32,7 +32,7 @@ I design, build, and operate production web platforms, high-load Python backends
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend** | `Python` · `FastAPI` · `async SQLAlchemy 2` · `aiogram 3` · `WebSockets` · `REST APIs` |
+| **Backend** | `Python` · `FastAPI` · `Rust (Axum)` · `async SQLAlchemy 2` · `aiogram 3` · `WebSockets` · `REST APIs` |
 | **Frontend** | `TypeScript` · `React 19` · `Vite` · `Tailwind CSS 4` · `shadcn/ui` · `Canvas / SVG` |
 | **Data & Caching** | `PostgreSQL 17 (pgvector)` · `Valkey / Redis` · `SQLite` · `MongoDB` |
 | **DevOps & Cloud** | `Docker & Compose` · `Ansible` · `GitHub Actions` · `Nginx` · `Linux` · `Cloudflare Tunnels & R2` · `Tailscale` · `Prometheus & Grafana` |
@@ -41,7 +41,8 @@ I design, build, and operate production web platforms, high-load Python backends
 
 ## Public Repositories
 
-- [**NVCLab/docker-skills**](https://github.com/NVCLab/docker-skills) — Modular AI agent skills for Dockerfiles, multi-stage & Distroless builds, BuildKit caching/secrets, and GitHub Actions CI.
+- [**NVCLab/idwick**](https://github.com/NVCLab/idwick) — Lightweight, headless-first OpenID Connect (OIDC) Identity Provider written in Rust (`axum`, PostgreSQL 17, Valkey) with an optional React/Vite SPA UI (`v0.x` WIP, MPL-2.0).
+- [**NVCLab/docker-skills**](https://github.com/NVCLab/docker-skills) — Modular AI agent skills for Dockerfiles, multi-stage & Distroless builds, BuildKit caching/secrets, Docker Compose, and GitHub Actions CI.
 - [**NVCLab/nvclab-issues**](https://github.com/NVCLab/nvclab-issues) — Public issue tracker, roadmap, and bug reports for NvcLab products.
 
 ---
